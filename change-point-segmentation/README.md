@@ -48,4 +48,4 @@ On Windows, install `psutil` before running the memory benchmark. That benchmark
 
 ## Authorship
 
-Roee Tekoah wrote the core segmentation logic. As recorded in the original report, ChatGPT assisted with vectorizing the candidate squared-error calculations in NumPy. Synthetic benchmark sequences and plots were developed with ChatGPT assistance.
+Roee Tekoah wrote the core segmentation logic.
